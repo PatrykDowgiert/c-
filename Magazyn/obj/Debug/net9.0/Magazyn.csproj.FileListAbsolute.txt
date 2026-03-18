@@ -1,0 +1,14 @@
+C:\Users\Patryk\Documents\School\C#\Magazyn\obj\Debug\net9.0\Magazyn.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Patryk\Documents\School\C#\Magazyn\obj\Debug\net9.0\Magazyn.AssemblyInfoInputs.cache
+C:\Users\Patryk\Documents\School\C#\Magazyn\obj\Debug\net9.0\Magazyn.AssemblyInfo.cs
+C:\Users\Patryk\Documents\School\C#\Magazyn\obj\Debug\net9.0\Magazyn.csproj.CoreCompileInputs.cache
+C:\Users\Patryk\Documents\School\C#\Magazyn\bin\Debug\net9.0\Magazyn.exe
+C:\Users\Patryk\Documents\School\C#\Magazyn\bin\Debug\net9.0\Magazyn.deps.json
+C:\Users\Patryk\Documents\School\C#\Magazyn\bin\Debug\net9.0\Magazyn.runtimeconfig.json
+C:\Users\Patryk\Documents\School\C#\Magazyn\bin\Debug\net9.0\Magazyn.dll
+C:\Users\Patryk\Documents\School\C#\Magazyn\bin\Debug\net9.0\Magazyn.pdb
+C:\Users\Patryk\Documents\School\C#\Magazyn\obj\Debug\net9.0\Magazyn.dll
+C:\Users\Patryk\Documents\School\C#\Magazyn\obj\Debug\net9.0\refint\Magazyn.dll
+C:\Users\Patryk\Documents\School\C#\Magazyn\obj\Debug\net9.0\Magazyn.pdb
+C:\Users\Patryk\Documents\School\C#\Magazyn\obj\Debug\net9.0\Magazyn.genruntimeconfig.cache
+C:\Users\Patryk\Documents\School\C#\Magazyn\obj\Debug\net9.0\ref\Magazyn.dll

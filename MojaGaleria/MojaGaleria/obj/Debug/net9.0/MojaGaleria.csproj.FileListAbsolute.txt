@@ -1,0 +1,14 @@
+C:\Users\Patryk\Documents\School\C#\MojaGaleria\MojaGaleria\bin\Debug\net9.0\MojaGaleria.exe
+C:\Users\Patryk\Documents\School\C#\MojaGaleria\MojaGaleria\bin\Debug\net9.0\MojaGaleria.deps.json
+C:\Users\Patryk\Documents\School\C#\MojaGaleria\MojaGaleria\bin\Debug\net9.0\MojaGaleria.runtimeconfig.json
+C:\Users\Patryk\Documents\School\C#\MojaGaleria\MojaGaleria\bin\Debug\net9.0\MojaGaleria.dll
+C:\Users\Patryk\Documents\School\C#\MojaGaleria\MojaGaleria\bin\Debug\net9.0\MojaGaleria.pdb
+C:\Users\Patryk\Documents\School\C#\MojaGaleria\MojaGaleria\obj\Debug\net9.0\MojaGaleria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Patryk\Documents\School\C#\MojaGaleria\MojaGaleria\obj\Debug\net9.0\MojaGaleria.AssemblyInfoInputs.cache
+C:\Users\Patryk\Documents\School\C#\MojaGaleria\MojaGaleria\obj\Debug\net9.0\MojaGaleria.AssemblyInfo.cs
+C:\Users\Patryk\Documents\School\C#\MojaGaleria\MojaGaleria\obj\Debug\net9.0\MojaGaleria.csproj.CoreCompileInputs.cache
+C:\Users\Patryk\Documents\School\C#\MojaGaleria\MojaGaleria\obj\Debug\net9.0\MojaGaleria.dll
+C:\Users\Patryk\Documents\School\C#\MojaGaleria\MojaGaleria\obj\Debug\net9.0\refint\MojaGaleria.dll
+C:\Users\Patryk\Documents\School\C#\MojaGaleria\MojaGaleria\obj\Debug\net9.0\MojaGaleria.pdb
+C:\Users\Patryk\Documents\School\C#\MojaGaleria\MojaGaleria\obj\Debug\net9.0\MojaGaleria.genruntimeconfig.cache
+C:\Users\Patryk\Documents\School\C#\MojaGaleria\MojaGaleria\obj\Debug\net9.0\ref\MojaGaleria.dll

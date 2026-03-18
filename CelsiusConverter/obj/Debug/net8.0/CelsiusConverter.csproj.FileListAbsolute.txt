@@ -1,0 +1,14 @@
+C:\Users\Patryk\Documents\School\C#\CelsiusConverter\bin\Debug\net8.0\CelsiusConverter.exe
+C:\Users\Patryk\Documents\School\C#\CelsiusConverter\bin\Debug\net8.0\CelsiusConverter.deps.json
+C:\Users\Patryk\Documents\School\C#\CelsiusConverter\bin\Debug\net8.0\CelsiusConverter.runtimeconfig.json
+C:\Users\Patryk\Documents\School\C#\CelsiusConverter\bin\Debug\net8.0\CelsiusConverter.dll
+C:\Users\Patryk\Documents\School\C#\CelsiusConverter\bin\Debug\net8.0\CelsiusConverter.pdb
+C:\Users\Patryk\Documents\School\C#\CelsiusConverter\obj\Debug\net8.0\CelsiusConverter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Patryk\Documents\School\C#\CelsiusConverter\obj\Debug\net8.0\CelsiusConverter.AssemblyInfoInputs.cache
+C:\Users\Patryk\Documents\School\C#\CelsiusConverter\obj\Debug\net8.0\CelsiusConverter.AssemblyInfo.cs
+C:\Users\Patryk\Documents\School\C#\CelsiusConverter\obj\Debug\net8.0\CelsiusConverter.csproj.CoreCompileInputs.cache
+C:\Users\Patryk\Documents\School\C#\CelsiusConverter\obj\Debug\net8.0\CelsiusConverter.dll
+C:\Users\Patryk\Documents\School\C#\CelsiusConverter\obj\Debug\net8.0\refint\CelsiusConverter.dll
+C:\Users\Patryk\Documents\School\C#\CelsiusConverter\obj\Debug\net8.0\CelsiusConverter.pdb
+C:\Users\Patryk\Documents\School\C#\CelsiusConverter\obj\Debug\net8.0\CelsiusConverter.genruntimeconfig.cache
+C:\Users\Patryk\Documents\School\C#\CelsiusConverter\obj\Debug\net8.0\ref\CelsiusConverter.dll

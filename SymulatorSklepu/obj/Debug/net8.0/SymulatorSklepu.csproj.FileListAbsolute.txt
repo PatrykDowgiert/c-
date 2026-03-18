@@ -1,0 +1,14 @@
+C:\Users\Patryk\Documents\School\C#\SymulatorSklepu\bin\Debug\net8.0\SymulatorSklepu.exe
+C:\Users\Patryk\Documents\School\C#\SymulatorSklepu\bin\Debug\net8.0\SymulatorSklepu.deps.json
+C:\Users\Patryk\Documents\School\C#\SymulatorSklepu\bin\Debug\net8.0\SymulatorSklepu.runtimeconfig.json
+C:\Users\Patryk\Documents\School\C#\SymulatorSklepu\bin\Debug\net8.0\SymulatorSklepu.dll
+C:\Users\Patryk\Documents\School\C#\SymulatorSklepu\bin\Debug\net8.0\SymulatorSklepu.pdb
+C:\Users\Patryk\Documents\School\C#\SymulatorSklepu\obj\Debug\net8.0\SymulatorSklepu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Patryk\Documents\School\C#\SymulatorSklepu\obj\Debug\net8.0\SymulatorSklepu.AssemblyInfoInputs.cache
+C:\Users\Patryk\Documents\School\C#\SymulatorSklepu\obj\Debug\net8.0\SymulatorSklepu.AssemblyInfo.cs
+C:\Users\Patryk\Documents\School\C#\SymulatorSklepu\obj\Debug\net8.0\SymulatorSklepu.csproj.CoreCompileInputs.cache
+C:\Users\Patryk\Documents\School\C#\SymulatorSklepu\obj\Debug\net8.0\SymulatorSklepu.dll
+C:\Users\Patryk\Documents\School\C#\SymulatorSklepu\obj\Debug\net8.0\refint\SymulatorSklepu.dll
+C:\Users\Patryk\Documents\School\C#\SymulatorSklepu\obj\Debug\net8.0\SymulatorSklepu.pdb
+C:\Users\Patryk\Documents\School\C#\SymulatorSklepu\obj\Debug\net8.0\SymulatorSklepu.genruntimeconfig.cache
+C:\Users\Patryk\Documents\School\C#\SymulatorSklepu\obj\Debug\net8.0\ref\SymulatorSklepu.dll
